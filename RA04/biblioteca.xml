@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<biblioteca>
+	<llibre disponibilitat="si"> 
+		<isbn>978-84-233-5033-4</isbn>
+		<titol>La plaça del Diamant</titol>
+		<autor>Mercè Rodoreda</autor>
+		<any>1962</any>
+		<genere>Novel·la</genere>
+		<preu moneda="EUR">12.50</preu>
+	</llibre>
+	
+	<llibre disponibilitat="no"> 
+		<isbn>978-84-662-1830-2</isbn>
+		<titol>Tirant lo Blanc</titol>
+		<autor>Joanot Martorell, Martí Joan de Galba</autor>
+		<any>1490</any>
+		<genere>Cavalleresca</genere>
+		<preu moneda="EUR">15.00</preu>
+	</llibre>
+	
+	<llibre disponibilitat="si"> 
+		<isbn>978-84-9759-123-4</isbn>
+		<titol>Mecanoscrit del segon origen</titol>
+		<autor>Manuel de Pedrolo</autor>
+		<any>1974</any>
+		<genere>ciència-ficció</genere>
+		<preu moneda="EUR">10.90</preu>
+	</llibre>
+</biblioteca>
+<!-- Primer un element pare que sigui biblioteca, despres dintre d'aixó elements fills que siguin els llibres -->
